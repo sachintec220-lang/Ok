@@ -1,0 +1,80 @@
+<resources>
+    <string name="app_name">GhostOTP</string>
+
+    <!-- Navigation -->
+    <string name="nav_inbox">Inbox</string>
+    <string name="nav_numbers">Numbers</string>
+    <string name="nav_sources">Sources</string>
+
+    <!-- Top bar & status -->
+    <string name="brand_subtitle">Temp SMS Receiver</string>
+    <string name="status_idle">Standby</string>
+    <string name="status_fetching_number">Finding number…</string>
+    <string name="status_polling_live">Live • %1$ds</string>
+    <string name="status_refreshing">Syncing…</string>
+    <string name="status_paused">Paused</string>
+    <string name="status_error">Blocked / Error</string>
+
+    <!-- Active Number Card -->
+    <string name="label_active_number">ACTIVE PUBLIC NUMBER</string>
+    <string name="label_no_number">No number active</string>
+    <string name="hint_tap_generate">Tap below to pull a live public number and watch for incoming verification codes.</string>
+    <string name="action_get_new_number">Get New Number</string>
+    <string name="action_finding_number">Searching…</string>
+    <string name="action_copy_number">Copy number</string>
+    <string name="action_copy_otp">Copy OTP %1$s</string>
+    <string name="action_copied_number">Number copied: %1$s</string>
+    <string name="action_copied_otp">OTP copied: %1$s</string>
+    <string name="action_pause_poll">Pause auto-poll</string>
+    <string name="action_resume_poll">Resume auto-poll</string>
+    <string name="action_refresh">Refresh</string>
+    <string name="action_retry">Retry</string>
+    <string name="action_switch_source">Switch source</string>
+    <string name="action_browse_numbers">Browse list</string>
+    <string name="action_open_source">Open page</string>
+
+    <!-- Inbox -->
+    <string name="section_incoming_otps">Incoming Messages</string>
+    <string name="filter_all">All</string>
+    <string name="filter_otp_only">OTP Only</string>
+    <string name="empty_inbox_title">Listening for SMS…</string>
+    <string name="empty_inbox_subtitle">New messages sent to this public number will appear automatically every %1$d seconds.</string>
+    <string name="empty_filtered_title">No OTP codes detected yet</string>
+    <string name="empty_filtered_subtitle">Switch to All to inspect every incoming text message.</string>
+    <string name="otp_badge_label">OTP CODE</string>
+    <string name="unknown_sender">SMS Service</string>
+    <string name="just_now">Just now</string>
+    <string name="public_warning_banner">Public inbox — anyone can read these messages. Never use for banking or private accounts.</string>
+    <string name="last_synced_format">Synced %1$s</string>
+
+    <!-- Numbers Browser -->
+    <string name="numbers_title">Available Numbers</string>
+    <string name="numbers_search_hint">Search country or digits…</string>
+    <string name="numbers_empty_title">No numbers loaded yet</string>
+    <string name="numbers_empty_subtitle">Pull a fresh batch from %1$s or switch to another provider.</string>
+    <string name="numbers_load_action">Load Numbers</string>
+    <string name="country_all">All</string>
+    <string name="action_use_number">Use</string>
+    <string name="label_active_badge">ACTIVE</string>
+
+    <!-- Sources & Settings -->
+    <string name="sources_title">Sources &amp; Polling</string>
+    <string name="section_providers">SMS Providers (HTTPS)</string>
+    <string name="section_polling">Polling Controls</string>
+    <string name="label_poll_interval">Auto-poll interval</string>
+    <string name="interval_seconds">%1$ds</string>
+    <string name="label_auto_poll">Auto-poll on number selection</string>
+    <string name="desc_auto_poll">Immediately check for incoming SMS after picking a number.</string>
+    <string name="label_haptics">Haptic pulse on new OTP</string>
+    <string name="desc_haptics">Subtle vibration when a fresh verification code arrives.</string>
+    <string name="section_diagnostics">Last Request Diagnostics</string>
+    <string name="diag_provider">Provider</string>
+    <string name="diag_status">Last Result</string>
+    <string name="diag_latency">Response Time</string>
+    <string name="diag_none">No requests yet</string>
+    <string name="diag_latency_ms">%1$d ms</string>
+    <string name="section_safety">Privacy Notice</string>
+    <string name="safety_disclaimer_body">GhostOTP connects over HTTPS to public free SMS websites. Every number and incoming message shown is publicly visible to all visitors of those sites. Do not use these numbers for banking, personal email, government IDs, or sensitive accounts.</string>
+    <string name="section_about">App Info</string>
+    <string name="about_version">GhostOTP 1.0 • HTTPS allowlisted parsing</string>
+</resources>

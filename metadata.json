@@ -1,0 +1,6 @@
+{
+  "name": "GhostOTP",
+  "description": "Live public temporary phone number viewer and OTP code extractor with auto-polling SMS inbox.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
